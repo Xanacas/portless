@@ -1,5 +1,8 @@
 minimumReleaseAge: 2880
 
+overrides:
+  "@angular/build>vite": 7.3.8
+
 allowBuilds:
   "@mongodb-js/zstd": false
   "@parcel/watcher": false
